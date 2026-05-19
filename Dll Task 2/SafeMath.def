@@ -1,0 +1,6 @@
+LIBRARY "SafeMath"
+EXPORTS
+    safeAdd
+    safeSub
+    safeMul
+    safeDiv
